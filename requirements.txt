@@ -1,0 +1,2 @@
+numpy
+torch  # optional: only for the GPU timing in fast.py
